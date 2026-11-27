@@ -1,5 +1,5 @@
 ---
-title: Shortcut start Mintlify local build
+title: Shortcut to start Mintlify local build
 description: Keyboard shortcut to quickly launch local docs build
 sidebar_label: mint dev shortcut
 ---
