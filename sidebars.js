@@ -34,7 +34,15 @@ const sidebars = {
         'vale-command-line'
       ],
     },
-    'cspell-spell-checker'
+    'cspell-spell-checker',
+    {
+      type: 'category',
+      label: 'Tips and shortcuts',
+      items:
+        [
+          'mint-dev-shortcut'
+        ]
+    }
   ],
 };
 

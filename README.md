@@ -13,20 +13,7 @@ It is published on github.io at [https://ashishguptaiitb.github.io/koreaidocs-co
 
 ## Contribute to Kore.ai Platform docs.
 
-Prerequisites to author and contribute are:
-
-- [Node.js](https://nodejs.org) v20.17.0 or later (LTS version recommended)
-- Get write access to this repo.
-- Install Mintlify CLI `npm i -g mintlify`.
-
-To author and preview, follow these steps:
-
-1. Clone the repo. Use GitHub Desktop client.
-1. Work only in your [product-specific branch](https://github.com/Koredotcom/docs-v2/branches) and your product-specific folder.
-1. Create or update the .mdx files or other assets.
-1. To preview locally, create a local build using `mint dev` or `mint dev --port xxxx` in the cloned repo's root folder.
-1. To preview on stage, create [a pull requests](https://github.com/Koredotcom/docs-v2/pulls) and view the deployment link in it.
-1. To publish your doc updates, request a review of your PR and wait for it to be merged. Do NOT merge on your own.
+[See repo readme](https://github.com/Koredotcom/docs-v2#contribute-to-this-documentation)
 
 ## Publish or update this contributor guide
 
