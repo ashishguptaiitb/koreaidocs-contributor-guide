@@ -4,8 +4,6 @@ description: Keyboard shortcut to quickly launch local docs build
 sidebar_label: mint dev shortcut
 ---
 
-## Keyboard shortcut to launch local docs build
-
 Follow these steps to create a keyboard shortcut that launches the Mintlify local development server:
 
 1. Create a batch file named `mint-local-build.bat` in your `Documents` folder.
